@@ -1,0 +1,114 @@
+[
+  {
+    "page": 1,
+    "name": "Im0.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-1-image-1.jpg",
+    "publicPath": "/assets/resource/lab-page-1-image-1.jpg",
+    "bytes": 1794323
+  },
+  {
+    "page": 1,
+    "name": "Im1.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-1-image-2.jpg",
+    "publicPath": "/assets/resource/lab-page-1-image-2.jpg",
+    "bytes": 1794323
+  },
+  {
+    "page": 2,
+    "name": "Im0.jp2",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-2-image-1.png",
+    "publicPath": "/assets/resource/lab-page-2-image-1.png",
+    "bytes": 584316
+  },
+  {
+    "page": 2,
+    "name": "Im0.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-2-image-2.jpg",
+    "publicPath": "/assets/resource/lab-page-2-image-2.jpg",
+    "bytes": 715985
+  },
+  {
+    "page": 3,
+    "name": "Im0.jp2",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-1.png",
+    "publicPath": "/assets/resource/lab-page-3-image-1.png",
+    "bytes": 2512715
+  },
+  {
+    "page": 3,
+    "name": "Im0.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-2.jpg",
+    "publicPath": "/assets/resource/lab-page-3-image-2.jpg",
+    "bytes": 109848
+  },
+  {
+    "page": 3,
+    "name": "Im1.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-3.jpg",
+    "publicPath": "/assets/resource/lab-page-3-image-3.jpg",
+    "bytes": 122450
+  },
+  {
+    "page": 3,
+    "name": "Im2.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-4.jpg",
+    "publicPath": "/assets/resource/lab-page-3-image-4.jpg",
+    "bytes": 133755
+  },
+  {
+    "page": 3,
+    "name": "Im3.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-5.jpg",
+    "publicPath": "/assets/resource/lab-page-3-image-5.jpg",
+    "bytes": 157220
+  },
+  {
+    "page": 3,
+    "name": "Im4.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-6.jpg",
+    "publicPath": "/assets/resource/lab-page-3-image-6.jpg",
+    "bytes": 118927
+  },
+  {
+    "page": 3,
+    "name": "Im5.jp2",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-3-image-7.png",
+    "publicPath": "/assets/resource/lab-page-3-image-7.png",
+    "bytes": 342080
+  },
+  {
+    "page": 4,
+    "name": "Im0.jp2",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-4-image-1.png",
+    "publicPath": "/assets/resource/lab-page-4-image-1.png",
+    "bytes": 4366914
+  },
+  {
+    "page": 4,
+    "name": "Im0.png",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-4-image-2.png",
+    "publicPath": "/assets/resource/lab-page-4-image-2.png",
+    "bytes": 108116
+  },
+  {
+    "page": 4,
+    "name": "Im0.png",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-4-image-3.png",
+    "publicPath": "/assets/resource/lab-page-4-image-3.png",
+    "bytes": 82179
+  },
+  {
+    "page": 4,
+    "name": "Im0.jpg",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-4-image-4.jpg",
+    "publicPath": "/assets/resource/lab-page-4-image-4.jpg",
+    "bytes": 382835
+  },
+  {
+    "page": 4,
+    "name": "Im1.png",
+    "path": "E:\\learn\\net-rebuild - codex\\public\\assets\\resource\\lab-page-4-image-5.png",
+    "publicPath": "/assets/resource/lab-page-4-image-5.png",
+    "bytes": 97124
+  }
+]
